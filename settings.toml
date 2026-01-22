@@ -1,0 +1,4 @@
+WIFI_SSID = "SandboxWifi"
+WIFI_PASSWORD = "WifiPassword"
+PORT = 80
+HOSTNAME = "picowifiducky"
